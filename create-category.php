@@ -69,6 +69,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         <tr>
           <th>ID</th>
           <th>Category Name</th>
+          <th>Category Details</th>
         </tr>
       </thead>
       <tbody>
